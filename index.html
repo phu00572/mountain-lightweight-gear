@@ -144,6 +144,27 @@
     .ui-btn { padding:13px 20px; background:var(--accent2); color:#0d1117; border:none; border-radius:10px;
       font-weight:900; font-size:19px; cursor:pointer; font-family:inherit; }
     .ui-btn:disabled { opacity:0.5; cursor:default; }
+
+    /* === 示範影片按鈕（資料在 script 的 VIDEOS 設定）=== */
+    .vid-box { display:grid; gap:14px 18px; text-align:left; margin-top:14px; }
+    .vid-group { min-width:0; }
+    .vid-head { font-size:18px; font-weight:900; color:var(--accent2); margin-bottom:7px; }
+    .vid-list { display:grid; gap:7px 10px; }
+    .vid-btn { display:flex; align-items:center; gap:9px; width:100%; padding:8px 12px; box-sizing:border-box;
+      background:rgba(79,195,247,0.12); border:1px solid rgba(79,195,247,0.45); border-radius:10px;
+      color:#eef3f7; font-size:17px; font-weight:700; font-family:inherit; line-height:1.3; text-align:left; cursor:pointer; }
+    .vid-btn:hover { background:rgba(79,195,247,0.26); }
+    .vid-btn .vi { flex:0 0 auto; width:26px; height:26px; border-radius:50%; background:var(--accent); color:#fff;
+      display:inline-flex; align-items:center; justify-content:center; font-size:11px; }
+    .vid-btn .vt { flex:1; min-width:0; }
+    .vid-btn .vtag { flex:0 0 auto; font-size:12px; font-weight:700; color:#9fb0bd; border:1px solid rgba(255,255,255,0.2);
+      border-radius:6px; padding:1px 6px; }
+    .vid-btn.pending { cursor:default; background:transparent; border-style:dashed; border-color:rgba(255,255,255,0.22); color:#8a99a5; }
+    .vid-btn.pending:hover { background:transparent; }
+    .vid-btn.pending .vi { background:#4a5862; }
+    body.mobile .vid-box, body.mobile .vid-list { grid-template-columns:1fr !important; }
+    body.mobile .vid-btn { font-size:15px; }
+    body.mobile .vid-box { padding-bottom:72px; }   /* 捲到底時最後一顆不被右下翻頁箭頭蓋住 */
     .qhead { font-size:1.05em; font-weight:900; margin-bottom:0.3em; color:#fff; }
     .live-badge { display:inline-block; background:#ff4757; color:#fff; padding:2px 9px; border-radius:12px;
       font-size:0.42em; vertical-align:middle; animation:pulse 1.5s infinite; margin-left:8px; }
@@ -370,7 +391,7 @@
         <div style="text-align:center;">
           <div class="qhead" style="font-size:1.4em;">✅ 揭曉</div>
           <p class="lead" style="font-size:0.84em;margin-top:0.5em;line-height:1.7;">一套個人模組，<b style="color:var(--accent2)">有效率地實施上升下降</b><br>其實只有 <span style="color:var(--accent);font-weight:900;font-size:1.7em;">1.1 ~ 1.2</span> 公斤</p>
-          <button class="ui-btn" style="margin-top:1em;padding:15px 30px;font-size:23px;display:inline-flex;align-items:center;gap:8px;" onclick="window.openVideo('pggHbR8W8Kg')">▶ 觀看示範：上升轉 OKA／義大利半扣下降</button>
+          <div class="vid-box" data-vids="p8" style="max-width:1120px;margin:18px auto 0;"></div>
         </div>
     </section>
 
@@ -432,6 +453,7 @@
             <div style="margin:5px 0;"><b style="color:var(--accent2)">滑輪鉤環</b>：鉤環、滑輪、快速上升時支撐上身</div>
           </div>
         </div>
+        <div class="vid-box" data-vids="p12" style="max-width:1210px;margin:12px auto 0;"></div>
     </section>
 
     <!-- ===== 8. 輕量化原則 ===== -->
@@ -460,12 +482,15 @@
           <img src="images/p9-atcp-1.jpeg" alt="ATC-P 系統照片1">
           <img src="images/p9-atcp-2.jpeg" alt="ATC-P 系統照片2">
         </div>
+        <div>
         <div class="comp-grid">
           <div class="comp"><span class="cn">ATC</span><span class="cr">確保／下降器</span></div>
           <div class="comp"><span class="cn">高效率勾環滑輪</span><span class="cr">省力滑輪</span></div>
           <div class="comp"><span class="cn">耐熱繩</span><span class="cr">摩擦抓結 · A-Bloc</span></div>
           <div class="comp b2"><span class="cn">夾繩器</span><span class="cr">B-Bloc</span></div>
           <div class="comp"><span class="cn">Sling 組合</span><span class="cr">固定點／延伸</span></div>
+        </div>
+        <div class="vid-box" data-vids="p14"></div>
         </div>
       </div>
     </section>
@@ -480,6 +505,7 @@
           <img src="images/p10-rpm-1.jpeg" alt="RPM 系統照片1">
           <img src="images/p10-rpm-2.jpeg" alt="RPM 系統照片2">
         </div>
+        <div>
         <div class="comp-grid">
           <div class="comp"><span class="cn">OKA 下降器</span><span class="cr">變形 8 字</span></div>
           <div class="comp"><span class="cn">高效率滑輪</span><span class="cr">省力</span></div>
@@ -487,6 +513,8 @@
           <div class="comp b2"><span class="cn">夾繩器</span><span class="cr">進程抓放</span></div>
           <div class="comp"><span class="cn">分立盤</span><span class="cr">多向分力</span></div>
           <div class="comp"><span class="cn">Sling 組合</span><span class="cr">固定點／延伸</span></div>
+        </div>
+        <div class="vid-box" data-vids="p15"></div>
         </div>
       </div>
     </section>
@@ -566,6 +594,7 @@
           <div style="font-size:15px;color:#9fb0bd;line-height:1.6;margin-top:12px;border-top:1px solid rgba(255,255,255,0.1);padding-top:8px;">
             <b style="color:var(--accent2);">組成（一組 ≈ 1.2–1.49kg）</b>：攀樹輔助繩 Marlow 17m · 側板滾珠滑輪 Tethys Pro · 耐熱繩 · Dyneema loop 7mm · O 環 ×3
           </div>
+          <div class="vid-box" data-vids="p19" style="margin-top:10px;"></div>
         </div>
       </div>
     </section>
@@ -630,7 +659,7 @@
 
 <!-- ===== 影片燈箱（YouTube 內嵌）===== -->
 <div id="video-lightbox" style="position:fixed;inset:0;z-index:1500;background:rgba(0,0,0,0.9);display:none;align-items:center;justify-content:center;padding:4vh 4vw;">
-  <div style="position:relative;width:100%;max-width:1120px;aspect-ratio:16/9;">
+  <div id="video-wrap" style="position:relative;width:min(92vw,1120px,calc(88vh*16/9));aspect-ratio:16/9;">
     <iframe id="video-frame" style="width:100%;height:100%;border:0;border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,0.6);" src="" title="示範影片" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
   </div>
   <button onclick="window.closeVideo()" aria-label="關閉影片" style="position:fixed;top:18px;right:22px;background:rgba(255,255,255,0.16);color:#fff;border:none;border-radius:50%;width:50px;height:50px;font-size:24px;cursor:pointer;line-height:1;">✕</button>
@@ -676,10 +705,77 @@
   window.addEventListener('orientationchange', ()=>setTimeout(applyResponsive,250));
   Reveal.on('slidechanged', e=>{ if(e.currentSlide) e.currentSlide.scrollTop=0; });   // 換頁後回到頁頂
 
-  // === 影片燈箱（YouTube）===
-  window.openVideo=function(id){
-    const lb=document.getElementById('video-lightbox');
-    document.getElementById('video-frame').src='https://www.youtube.com/embed/'+id+'?autoplay=1&rel=0&modestbranding=1';
+  // === 示範影片清單（要補連結：把 u:'' 填入 YouTube 網址即可，youtu.be／shorts／watch 皆可）===
+  const VIDEOS = {
+    p8: [
+      { head:'🎬 個人模組・上升下降', items:[
+        { t:'輕量化模組設定胸繩', u:'' },
+        { t:'輕量化個人裝備 1.2 公斤', u:'' },
+        { t:'輕量化個人上升下降 1', u:'' },
+        { t:'輕量化個人上升下降 2', u:'' },
+        { t:'輕量化個人上升下降 3', u:'' },
+      ]},
+      { head:'🔒 下降 LOCK', items:[
+        { t:'義大利半扣 Lock（MMO）', u:'' },
+        { t:'OKA 下降 LOCK', u:'' },
+        { t:'8 字環正常模式下降 LOCK', u:'https://youtube.com/shorts/XkA7gGJZZZ8' },
+        { t:'8 字環高摩擦模式下降 LOCK', u:'https://youtube.com/shorts/WducR3dCspE' },
+        { t:'ATC 豬鼻子 LOCK', u:'https://youtube.com/shorts/26QFlvEFrsY' },
+      ]},
+    ],
+    p12: [
+      { head:'🎬 示範影片', items:[
+        { t:'輕量化個人加團體裝備 2.3 公斤', u:'' },
+      ]},
+    ],
+    p14: [
+      { head:'🎬 示範影片', cols:2, items:[
+        { t:'VD 結', u:'https://youtu.be/teHxRJ6boGo' },
+        { t:'ATC-P 上拉下放', u:'https://youtu.be/571IGag9dPY' },
+      ]},
+    ],
+    p15: [
+      { head:'🎬 示範影片', cols:2, items:[
+        { t:'VD 結', u:'https://youtu.be/teHxRJ6boGo' },
+        { t:'RPM 上拉下放', u:'' },
+      ]},
+    ],
+    p19: [
+      { head:'🎬 示範影片', cols:2, items:[
+        { t:'Lanyard 上升下降', u:'https://youtu.be/xWXduMyPb0A' },
+        { t:'Lanyard 使用在 1/2 拖拉', u:'https://youtu.be/uP0QESKkeyA' },
+        { t:'Lanyard 使用在 1/3 拖拉', u:'https://youtu.be/97k79-lIsU0' },
+        { t:'Lanyard 定位使用', u:'https://youtu.be/azZ9KDr6Phc' },
+        { t:'Lanyard 延伸固定點', u:'https://youtu.be/-p4qkr0cgZg' },
+      ]},
+    ],
+  };
+  function ytId(u){
+    const m = String(u||'').match(/(?:youtu\.be\/|\/shorts\/|\/embed\/|[?&]v=)([\w-]{11})/);
+    return m ? m[1] : '';
+  }
+  function renderVideos(){
+    document.querySelectorAll('.vid-box[data-vids]').forEach(box=>{
+      const groups = VIDEOS[box.dataset.vids] || [];
+      box.style.gridTemplateColumns = 'repeat(' + groups.length + ',minmax(0,1fr))';
+      box.innerHTML = groups.map(g=>{
+        const btns = g.items.map(v=>{
+          const id = ytId(v.u), vert = /\/shorts\//.test(v.u);
+          if(!id) return '<button class="vid-btn pending" disabled><span class="vi">▶</span><span class="vt">'+v.t+'</span><span class="vtag">影片準備中</span></button>';
+          return '<button class="vid-btn" onclick="window.openVideo(\''+id+'\','+vert+')"><span class="vi">▶</span><span class="vt">'+v.t+'</span>'+(vert?'<span class="vtag">直式</span>':'')+'</button>';
+        }).join('');
+        return '<div class="vid-group"><div class="vid-head">'+g.head+'</div><div class="vid-list" style="grid-template-columns:repeat('+(g.cols||1)+',minmax(0,1fr));">'+btns+'</div></div>';
+      }).join('');
+    });
+  }
+  renderVideos();
+
+  // === 影片燈箱（YouTube；vertical＝Shorts 直式 9:16）===
+  window.openVideo=function(id, vertical){
+    const lb=document.getElementById('video-lightbox'), wrap=document.getElementById('video-wrap');
+    if(vertical){ wrap.style.width='min(92vw,calc(88vh*9/16))'; wrap.style.aspectRatio='9/16'; }
+    else       { wrap.style.width='min(92vw,1120px,calc(88vh*16/9))'; wrap.style.aspectRatio='16/9'; }
+    document.getElementById('video-frame').src='https://www.youtube.com/embed/'+id+'?autoplay=1&rel=0&modestbranding=1&playsinline=1';
     lb.style.display='flex';
   };
   window.closeVideo=function(){
