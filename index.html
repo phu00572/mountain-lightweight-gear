@@ -130,6 +130,66 @@
     body.mobile .p6card .io-text { font-size:16px !important; }
     body.mobile .p6card .io-text > div { font-size:16px !important; }
 
+    /* === 繩索延展率與墜落衝擊力頁 === */
+    .rope2 { display:grid; grid-template-columns:0.72fr 1.28fr; gap:20px; align-items:stretch; }
+    .rope2 > * { min-width:0; }
+    .rope-left { display:flex; flex-direction:column; gap:12px; }
+    .rope-card { background:rgba(79,195,247,0.1); border-left:5px solid var(--accent2); border-radius:10px; padding:12px 16px; text-align:left; }
+    .rope-card.ex { background:rgba(255,183,77,0.1); border-left-color:var(--warn); flex:1; }
+    .rope-card .rh { font-size:18px; font-weight:900; color:var(--accent2); margin-bottom:6px; }
+    .rope-card.ex .rh { color:var(--warn); }
+    .rope-card .rf { font-size:22px; font-weight:900; color:#fff; line-height:1.5; white-space:nowrap; }
+    .rope-card .sq { display:inline-block; border-top:2px solid currentColor; padding:0 3px; line-height:1.12; margin-left:-3px; }
+    .rope-card .rt { font-size:16px; color:#dbe3ea; line-height:1.6; }
+    .rope-card .rt b { color:#fff; }
+    .rope-card .rans { font-size:26px; font-weight:900; color:var(--accent); }
+    .reveal table.rope td { padding:6px 10px; vertical-align:middle; font-size:16px; line-height:1.35; }
+    table.rope .rn { font-weight:700; color:#fff; margin-right:6px; }
+    table.rope .rs { display:inline-block; font-size:14px; color:#9fb0bd; }
+    table.rope .rtag { display:inline-block; font-size:13px; font-weight:700; border-radius:6px; padding:0 7px; margin-right:6px; }
+    table.rope .rtag.main { background:var(--accent2); color:#0d1117; }
+    table.rope .rtag.est { border:1px dashed var(--warn); color:var(--warn); }
+    table.rope tr.main td { background:rgba(79,195,247,0.13); }
+    table.rope td.el { text-align:right; white-space:nowrap; font-weight:700; }
+    table.rope .fb { display:grid; grid-template-columns:1fr 42px 42px 48px; gap:5px; align-items:center; }
+    table.rope .bars { position:relative; display:flex; flex-direction:column; gap:2px; }
+    table.rope .ft { position:relative; height:6px; border-radius:3px; background:rgba(255,255,255,0.07); }
+    table.rope .ft i { position:absolute; left:0; top:0; bottom:0; border-radius:3px; background:#7f93a3; }
+    table.rope tr.hyper .ft i { background:var(--accent); }
+    table.rope tr.main .ft i { background:var(--accent2); }
+    table.rope .ft.f6 i { opacity:0.55; }
+    table.rope .ft.f1 i { opacity:0.3; }
+    table.rope .fv.f1 { color:#7f8f9c; }
+    table.rope .ft u { position:absolute; top:2px; height:2px; background:#fff; border-radius:1px; }
+    table.rope .bars b.lim { position:absolute; top:-4px; bottom:-4px; left:42.9%; border-left:2px dashed var(--warn); }
+    .rope-legend i.limk { width:0; height:13px; border-left:2px dashed var(--warn); border-radius:0; }
+    table.rope .fv.f6 { color:#9fb0bd; }
+    table.rope th .ff { display:inline-block; width:42px; text-align:right; margin-left:6px; }
+    table.rope .fv { font-size:16px; font-weight:900; color:#fff; white-space:nowrap; text-align:right; }
+    .rope-legend { display:flex; flex-wrap:wrap; gap:4px 16px; font-size:14px; color:#cfd8e0; margin-top:7px; }
+    .rope-legend i { display:inline-block; width:12px; height:12px; border-radius:3px; margin-right:6px; vertical-align:-1px; }
+    .rope-note { font-size:14px; color:#9fb0bd; line-height:1.5; margin-top:4px; text-align:left; }
+    .rope-pts { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:12px; }
+    .rope-pts > div { background:rgba(255,255,255,0.06); border-top:4px solid var(--accent); border-radius:10px; padding:9px 13px; text-align:left; }
+    .rope-pts .k { font-size:18px; font-weight:900; color:#fff; line-height:1.3; margin-bottom:3px; }
+    .rope-pts .d { font-size:15px; color:#cfd8e0; line-height:1.5; }
+    .reveal .rope-std { font-size:17px; line-height:1.5; margin:0 0 10px; }
+    .rope-std b { color:var(--warn); }
+    .rope-std span { display:inline-block; }
+    .rope-std i { font-style:normal; }
+    body.mobile .rope-std i { display:none; }
+    body.mobile .rope-std span, body.mobile .rope-std b { display:block; }
+    .rope-src { font-size:12.5px; color:#7f8f9c; margin-top:8px; text-align:left; line-height:1.4; }
+    body.mobile .rope2, body.mobile .rope-pts { grid-template-columns:1fr; }
+    body.mobile .rope-card .rf { font-size:20px; }
+    body.mobile .rope-src { padding-bottom:60px; }   /* 避免捲到底時被浮動按鈕與翻頁箭頭蓋住 */
+    body.mobile table.rope .rn { display:block; }
+    body.mobile .reveal table.rope td, body.mobile table.rope th { padding-left:7px; padding-right:7px; }
+    body.mobile table.rope .fb { grid-template-columns:1fr 1fr 1fr; gap:3px 4px; }
+    body.mobile table.rope .bars { grid-column:1 / 4; }
+    body.mobile table.rope th .ff { width:auto; }
+    body.mobile table.rope .fv { text-align:left; }
+
     /* === 一般卡片 / stat === */
     .stat-row { display:flex; gap:18px; justify-content:center; margin-top:0.7em; flex-wrap:wrap; }
     .stat-card { background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.15); border-radius:14px; padding:18px 24px; text-align:center; }
@@ -563,6 +623,53 @@
           <tbody id="grp-tbody"></tbody>
         </table>
       </div>
+    </section>
+
+    <!-- ===== 繩索延展率與墜落衝擊力 ===== -->
+    <section data-background-image="images/bg-rope.jpg" data-background-size="cover" data-background-opacity="0.12" data-background-color="#0f141c" id="slide-ropeforce">
+      <h2 style="margin-bottom:0.05em;">📉 繩索延展率與墜落衝擊力</h2>
+      <p class="sys-sub" style="margin-bottom:2px;">以 80 kg 人員，並行計算墜落係數 0.3（EN 1891 Type B 檢測條件）、0.6 與 1：延展率越低、係數越大，衝擊力越大</p>
+      <p class="sys-sub rope-std"><b>EN 1891 Type B 檢測標準（80 kg）</b><i>：</i><span>衝擊力 ≤ 6 kN（墜落係數 0.3）</span><i>｜</i><span>耐墜落 ≥ 5 次（墜落係數 1）</span><i>｜</i><span>延展率 ≤ 5%</span><i>｜</i><span>靜態強度 ≥ 18 kN、含繩結 ≥ 12 kN</span></p>
+      <div class="rope2">
+        <div class="rope-left">
+          <div class="rope-card">
+            <div class="rh">計算方式（線性彈簧模型）</div>
+            <div class="rf">F = mg + √<span class="sq">(mg)² + 2 × mg × f × EA</span></div>
+            <div class="rt" style="margin-top:6px;"><b>m</b>：人員質量 80 kg　<b>f</b>：墜落係數 0.3／0.6／1<br><b>EA</b>：繩索勁度 ＝ (100 kg × 9.81) ÷ ε<br><b>ε</b>：50→150 kg 的延展率</div>
+          </div>
+          <div class="rope-card ex">
+            <div class="rh">範例：Tendon Canyon Dry 9.0</div>
+            <div class="rt">80 kg、ε ＝ 3.6%<br>mg ＝ 80 × 9.81 ≈ 785 N<br>EA ＝ 981 ÷ 0.036 ≈ 27,250 N<br>F ≈ 785 + √<span class="sq">785² + 2×785×<b>f</b>×27,250</span></div>
+            <div class="rans"><span style="font-size:16px;color:#9fb0bd;font-weight:700;">f 0.3 </span>4.5　<span style="font-size:16px;color:#9fb0bd;font-weight:700;">f 0.6 </span>5.9　<span style="font-size:16px;color:#9fb0bd;font-weight:700;">f 1 </span>7.4 <span style="font-size:18px;">kN</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="gear-table-wrap" style="max-height:none;">
+            <table class="gear rope">
+              <thead><tr><th>繩索</th><th style="width:62px;text-align:right;">延展率</th><th style="width:40%;">衝擊力 kN（80 kg）<span style="float:right;"><span class="ff">f 0.3</span><span class="ff" style="color:#9fb0bd;">f 0.6</span><span class="ff" style="color:#7f8f9c;width:48px;">f 1</span></span></th></tr></thead>
+              <tbody>
+              <tr class="hyper"><td><span class="rn">CE4Y Quick-Line 7.6</span><span class="rs">EN 564／UIAA 110</span></td><td class="el">1.4%</td><td><div class="fb"><div class="bars"><div class="ft"><i style="width:47.1%"></i></div><div class="ft f6"><i style="width:64.3%"></i></div><div class="ft f1"><i style="width:80.7%"></i></div><b class="lim"></b></div><span class="fv">6.6</span><span class="fv f6">9.0</span><span class="fv f1">11.3</span></div></td></tr>
+              <tr class="hyper"><td><span class="rn">Resc Tec 8mm</span><span class="rtag est">推估</span><span class="rs">Teufelberger · EN 564 · MBS 29 kN</span></td><td class="el">1–2%</td><td><div class="fb"><div class="bars"><div class="ft"><i style="width:45.7%"></i><u style="left:40.0%;width:14.3%"></u></div><div class="ft f6"><i style="width:62.1%"></i><u style="left:54.3%;width:20.0%"></u></div><div class="ft f1"><i style="width:77.9%"></i><u style="left:68.6%;width:25.7%"></u></div><b class="lim"></b></div><span class="fv">6.4</span><span class="fv f6">8.7</span><span class="fv f1">10.9</span></div></td></tr>
+              <tr class="hyper"><td><span class="rn">CE4Y Pick-Line 9.0 ②</span><span class="rs">依 EN 1891 Type B 測試</span></td><td class="el">1.8%</td><td><div class="fb"><div class="bars"><div class="ft"><i style="width:42.1%"></i></div><div class="ft f6"><i style="width:57.1%"></i></div><div class="ft f1"><i style="width:72.1%"></i></div><b class="lim"></b></div><span class="fv">5.9</span><span class="fv f6">8.0</span><span class="fv f1">10.1</span></div></td></tr>
+              <tr class="main"><td><span class="rn">KMIII 9.5mm</span><span class="rtag main">本課程主繩</span><span class="rs">EN 1891 Type A</span></td><td class="el">1.8%</td><td><div class="fb"><div class="bars"><div class="ft"><i style="width:42.1%"></i></div><div class="ft f6"><i style="width:57.1%"></i></div><div class="ft f1"><i style="width:72.1%"></i></div><b class="lim"></b></div><span class="fv">5.9</span><span class="fv f6">8.0</span><span class="fv f1">10.1</span></div></td></tr>
+              <tr class="main"><td><span class="rn">Tendon Military 9mm ①</span><span class="rtag main">本課程主繩</span><span class="rs">EN 1891 Type B</span></td><td class="el">2.6%</td><td><div class="fb"><div class="bars"><div class="ft"><i style="width:36.4%"></i></div><div class="ft f6"><i style="width:48.6%"></i></div><div class="ft f1"><i style="width:60.7%"></i></div><b class="lim"></b></div><span class="fv">5.1</span><span class="fv f6">6.8</span><span class="fv f1">8.5</span></div></td></tr>
+              <tr class=""><td><span class="rn">EN 1891 Type B 常見實測</span><span class="rs">對照基準</span></td><td class="el">3.3%</td><td><div class="fb"><div class="bars"><div class="ft"><i style="width:32.9%"></i></div><div class="ft f6"><i style="width:43.6%"></i></div><div class="ft f1"><i style="width:55.0%"></i></div><b class="lim"></b></div><span class="fv">4.6</span><span class="fv f6">6.1</span><span class="fv f1">7.7</span></div></td></tr>
+              <tr class=""><td><span class="rn">Tendon Canyon Dry 9.0</span><span class="rs">EN 1891 Type A</span></td><td class="el">3.6%</td><td><div class="fb"><div class="bars"><div class="ft"><i style="width:32.1%"></i></div><div class="ft f6"><i style="width:42.1%"></i></div><div class="ft f1"><i style="width:52.9%"></i></div><b class="lim"></b></div><span class="fv">4.5</span><span class="fv f6">5.9</span><span class="fv f1">7.4</span></div></td></tr>
+              <tr class=""><td><span class="rn">EN 1891 Type B 延展率上限</span><span class="rs">對照基準</span></td><td class="el">5%</td><td><div class="fb"><div class="bars"><div class="ft"><i style="width:27.9%"></i></div><div class="ft f6"><i style="width:37.1%"></i></div><div class="ft f1"><i style="width:45.7%"></i></div><b class="lim"></b></div><span class="fv">3.9</span><span class="fv f6">5.2</span><span class="fv f1">6.4</span></div></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="rope-legend"><span><i style="background:var(--accent)"></i>超靜態繩</span><span><i style="background:var(--accent2)"></i>本課程主繩</span><span><i style="background:#7f93a3"></i>對照</span><span>由深到淺：f 0.3／0.6／1</span><span><i class="limk"></i>6 kN 上限</span><span><i style="background:#fff;height:4px;vertical-align:4px;"></i>推估範圍</span></div>
+          <div class="rope-note">① 採目錄值 2.6%；另有產品頁寫 5%（約 3.9／5.2／6.4 kN），以實繩標籤或說明書為準。<br>② 採 V2 規格 1.8%；另有規格寫 1.4%（約 6.6／9.0／11.3 kN）。</div>
+        </div>
+      </div>
+      <div class="rope-pts">
+        <div><div class="k">超靜態繩不可承受墜落</div><div class="d">CE4Y、Resc Tec 只用於垂降與靜態負載，不可當確保繩。</div></div>
+        <div><div class="k">低延展繩也不適合</div><div class="d">包含兩條主繩與 Canyon Dry；會發生墜落的情境，改用動力繩（EN 892）。</div></div>
+        <div style="border-top-color:var(--warn);"><div class="k">Resc Tec 的弱點在繩芯</div><div class="d">耐熱靠 Technora 外皮；UHMWPE 芯約 145°C 熔化，留意高摩擦下降。</div></div>
+        <div style="border-top-color:var(--accent2);"><div class="k">數字怎麼看</div><div class="d">6 kN 上限只對應 f 0.3；f 0.6、f 1 為對照，非檢測條件。模型未計繩結、吊帶與人體吸收，數值偏高；UHMWPE 可能低估。</div></div>
+      </div>
+      <div class="rope-src">來源：Gearshop（CE4Y 規格）、Viladomat（Tendon Canyon Dry）、Teufelberger／SAR Products（Resc Tec）、Teufelberger（KMIII）、Tendon 目錄（Military）、EN 1891 標準說明。衝擊力為公式計算值，非實測。</div>
     </section>
 
     <!-- ===== Lanyard 功能（獨立頁，各式擔架之前）===== -->
